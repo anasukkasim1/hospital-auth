@@ -1,0 +1,21 @@
+[
+  {
+    "id": 90011234,
+    "name": "Rahul",
+    "type": "doctor",
+    "dept": "ortho",
+    "phone": 9876543210,
+    "email": "rahul@hospital.com",
+    "address": "chennai",
+    "pass": {
+      "0": 72,
+      "1": 101,
+      "2": 97,
+      "3": 108,
+      "4": 64,
+      "5": 51,
+      "6": 50,
+      "7": 49
+    }
+  }
+]
